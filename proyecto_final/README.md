@@ -1,4 +1,5 @@
 #  Proyecto Final: Asistente Virtual RAG — Catálogo Chocoyogos
+# Integrantes : WILBERTH OSWALDO CANUL CONCHA , OMAR ANTONIO HERRERA ESPINOSA , DIEGO RAMIREZ MENENDEZ
 
 Sistema de **Generación Aumentada por Recuperación (RAG)** con arquitectura desacoplada (FastAPI + Streamlit + ChromaDB + Google Gemini). En lugar de depender del conocimiento general del modelo de lenguaje, el sistema busca evidencia verificable dentro del catálogo y documentos locales, obligando a la IA a responder únicamente con base en los fragmentos recuperados y citando sus fuentes exactas.
 
